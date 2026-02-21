@@ -1,0 +1,38 @@
+/home/chenghaonan/project/project1_trajectories/3D/HTN/V1/plot
+/home/chenghaonan/anaconda3/envs/traj/lib/python3.10/site-packages/DiNetxify
+E:\bdtb\BaiduSyncdisk\1.project\project_trajectories\3D\HTN\V1\result2\轨迹结果\配色更改
+E:\bdtb\BaiduSyncdisk\1.project\project_trajectories\参考\华西3D\DiNetxify-main\src\DiNetxify
+
+
+平替工具清单来咯～
+
+【白嫖档】
+n8n + Claude API（Docker隔离跑，零成本）
+
+【平替档】
+Pipedream（自带沙箱，不碰主力机）
+
+【首选档】
+树莓派/旧电脑（物理隔离，坏了不心疼）
+
+⚠️三句话保命：
+
+别上主力机，先搞独立机器
+权限从小到大开，别碰支付密码库，锁死权限
+
+（工具名就这么点，别贪多，先装门禁再说）
+
+
+git指令：
+
+git config --global user.name "你的名字或昵称"
+
+git config --global user.email "你的邮箱"
+
+ssh-keygen -t rsa -C "你的邮箱"
+
+cat ~/.ssh/id_rsa.pub
+
+仓库链接：https://gitee.com/your_k/m3-64-gd32f103.git
+
+注：由于是用word编辑的教程文档，所以这边上传的是图片形式。 
